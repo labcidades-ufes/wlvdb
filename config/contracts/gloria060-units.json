@@ -1,0 +1,65 @@
+{
+  "schema": "wlv-gloria-unit-contract/1",
+  "source": "GLORIA",
+  "version": "060",
+  "monetary_unit": "thousand_current_USD",
+  "usd_per_source_unit": 1000,
+  "price_layer": "basic",
+  "readme_sha256": "8840c91ec3d694706fc179c95d73de094beb4ba5f6f1c45927f631804be87134",
+  "release_notes_sha256": "fe40c3a4d1a1a7671bb19e3f3a7864e81bdaee501eec70d9cb72238b71e13384",
+  "provenance": {
+    "url": "https://drive.google.com/file/d/16jbdtWTrIEANls8eDTfprFPKuRhTbTMk/view",
+    "document": "GLORIA Release Notes 060",
+    "origin": "Root of latest_releases shared by IELab; current documentary revision",
+    "pdf_page": 6,
+    "section": "Deposited files, item ii",
+    "declaration": "GLORIA Multi-region input-output (MRIO) database, in units of current ‘000 US$",
+    "verified_date": "2026-10-07"
+  },
+  "provenance_history": [
+    {
+      "release_notes_sha256": "7185ef5f57e6a612cc70a1bcea4b827dc68ab5211df3631f067837b358e792ff",
+      "url": "https://drive.google.com/file/d/1GYb--MiNV2tjvpD5edrWDHQIAE9vrqYe/view",
+      "shared_060_folder_copy_url": "https://drive.google.com/file/d/1_UA1-q0N--nGyNKXvxBS-Z_hmjcyeqzF/view",
+      "document": "GLORIA Release Notes 060",
+      "bytes": 22451893,
+      "pdf_pages": 34,
+      "pdf_page": 6,
+      "section": "Deposited files, item ii",
+      "declaration": "GLORIA Multi-region input-output (MRIO) database, in units of current ‘000 US$",
+      "verified_date": "2026-10-06",
+      "status": "Previous official documentary revision; preserved for provenance"
+    }
+  ],
+  "documentation_revision": {
+    "bytes": 22455300,
+    "pdf_pages": 35,
+    "comparison_evidence": "temp/gloria-060-implementation/results/gloria-release-notes-comparison.json",
+    "comparison_sha256": "4279de5e4e703e10f9e0b5587235260dc813936a6986a385ef3ee2c751c2106c",
+    "readme_shared_copy_url": "https://drive.google.com/file/d/1Tr0A-MoSyg3W--aJjSnivZP2SWbMtBXZ/view",
+    "readme_byte_identical": true,
+    "material_change": {
+      "pdf_page": 19,
+      "subject": "Greenland in the description of residual regions",
+      "previous_region": "XAM",
+      "current_region": "XEU",
+      "numeric_reallocation_claimed": false
+    },
+    "numeric_contract_changed": false
+  },
+  "employment": {
+    "catalogue_unit": "ppl",
+    "catalogue_ids": {"female": 368, "male": 369, "skill_high": 370, "skill_middle": 371, "skill_low": 372},
+    "population": "modelled_GLORIA_employment_unspecified_status",
+    "release_notes_caveat": "The release notes describe employment in full-time equivalents and reconciliation using compensation divided by annual wages. The catalogue labels the unit ppl. Neither employee status nor an observed headcount is inferred from that label.",
+    "hours_in_catalogue": false
+  },
+  "value_added": {
+    "compensation_empe": "D.1",
+    "taxes_production": "D.29",
+    "subsidies_production": "D.39",
+    "operating_surplus_net": "B.2n",
+    "mixed_income_net": "B.3n",
+    "cfc": "K.1"
+  }
+}

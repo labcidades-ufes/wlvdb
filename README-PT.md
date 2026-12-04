@@ -28,6 +28,15 @@ alternativas preservadas não são executáveis, mesmo com a opção experimenta
 Pesquisadores podem consumir os resultados em scripts próprios de análise;
 preparação e geração de artigos estão fora do projeto.
 
+A [integração GLORIA 060](docs/gloria-integration-pt.md) acrescenta um adaptador
+para as 164 regiões e os 120 setores nativos, com emprego modelado, hipóteses
+explícitas de jornada e renda mista e CFC publicado pela fonte. A cadeia de
+importação, cálculo e exportação ao painel exige arquivos anuais autenticados.
+A série real 1990–2029 foi executada e auditada integralmente; os anos
+2024–2029 são projeções da fonte. O cenário principal assume 2.080 horas anuais
+e depreciação incorporada zero, preservando o CFC publicado e as taxas
+indisponíveis. O acesso às matrizes anuais é administrado pelo IELab.
+
 ## Escolha um percurso de leitura
 
 A documentação relaciona **o que está sendo medido**, **como se calcula** e

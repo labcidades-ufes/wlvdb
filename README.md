@@ -28,6 +28,15 @@ definitions are not executable, including with experimental opt-in. Researchers
 can use results in their own external analysis scripts; paper preparation and
 generation are outside this project.
 
+The [GLORIA 060 integration (Portuguese)](docs/gloria-integration-pt.md) adds an
+adapter for the native 164 regions and 120 sectors, modelled employment with
+explicit working-time and mixed-income assumptions, and source-reported CFC.
+Import, native calculation and panel export require authenticated annual files.
+The real 1990–2029 series has been run and independently audited in full;
+2024–2029 are source projections. The primary scenario assumes 2,080 annual
+hours and zero embodied depreciation, preserving reported CFC and unavailable
+rates. IELab manages access to the annual source matrices.
+
 ## Choose a reading path
 
 The documentation connects **what is being measured**, **how it is calculated**
